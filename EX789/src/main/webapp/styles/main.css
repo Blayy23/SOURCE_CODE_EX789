@@ -1,0 +1,72 @@
+@charset "UTF-8";
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11pt;
+    margin-left: 2em;
+    margin-right: 2em;
+}
+
+h1, h2 {
+    color: rgb(45, 86, 166);
+}
+
+table {
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 50em;
+    margin-bottom: 1em;
+}
+
+th, td {
+    border: 1px solid black;
+    text-align: left;
+    padding: .5em;
+}
+
+.right {
+    text-align: right;
+}
+
+#quantity {
+    width: 2em;
+}
+
+form {
+    margin-bottom: .5em;
+}
+
+label {
+    float: left;
+    width: 8em;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="email"] {
+    width: 15em;
+    margin-left: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+.inline-form {
+    display: inline;
+    margin: 0;
+}
+
+.nav-links {
+    margin-bottom: 1em;
+}
+
+.nav-links a {
+    margin-right: 1em;
+}
+
+.notice {
+    color: #991b1b;
+    font-weight: bold;
+}
+
+br {
+    clear: both;
+}
